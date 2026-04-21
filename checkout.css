@@ -1,0 +1,60 @@
+body {
+  font-family: Arial;
+  background: #f6f6f6;
+}
+
+.checkout-container {
+  display: flex;
+  max-width: 1100px;
+  margin: 40px auto;
+  gap: 30px;
+}
+
+.checkout-left, .checkout-right {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.checkout-left {
+  flex: 2;
+}
+
+.checkout-right {
+  flex: 1;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.radio-box {
+  display: block;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: #000;
+  color: #fff;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}

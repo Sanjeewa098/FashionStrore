@@ -1,0 +1,386 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background: #111;
+    color: white;
+    padding: 15px 30px;
+}
+
+header h1 {
+    display: inline-block;
+}
+
+nav {
+    float: right;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    background: linear-gradient(to right, #000, #444);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CATEGORY SECTION
+========================= */
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.categories .card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.categories .card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #111;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.categories .card a:hover {
+    background: #ff9800;
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+.product {
+    background: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.product button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #ff9800;
+}
+
+/* =========================
+   OLD FORMS
+========================= */
+form {
+    background: white;
+    width: 300px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+form h2 {
+    margin-bottom: 15px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #ff9800;
+}
+
+/* =========================
+   CART
+========================= */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+ul li {
+    background: white;
+    padding: 10px;
+    margin: 10px auto;
+    width: 300px;
+    border-radius: 5px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+
+/* ================= NEW HOME PAGE DESIGN ================= */
+
+/* HEADER */
+.main-header {
+    background: #000;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff9800;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.login-btn {
+    background: #ff9800;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* HERO */
+.hero-banner {
+    height: 450px;
+    background: linear-gradient(to right, #000000c0, #00000080),
+    url("https://via.placeholder.com/1400x500");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+}
+
+.hero-text .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ff9800;
+    padding: 12px 25px;
+    color: #000;
+    text-decoration: none;
+}
+
+/* PROMOTIONS */
+.promo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px;
+}
+
+.promo-card {
+    width: 45%;
+    padding: 40px;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.sale {
+    background: #ff5722;
+}
+
+.offer {
+    background: #009688;
+}
+
+/* PRODUCTS */
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 0 60px 60px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.product-card button {
+    margin-top: 10px;
+    background: #000;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: #ff9800;
+}
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.footer-col h3 {
+    margin-bottom: 15px;
+}
+
+.footer-col a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer-col a:hover {
+    color: #ff9800;
+}
+
+
+
+/* ===== HERO SLIDER ===== */
+.hero-banner {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+}
+
+.slides {
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.hero-text {
+    color: white;
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+}
+
+.hero-text p {
+    margin: 10px 0 20px;
+    font-size: 18px;
+}
+
+.hero-text .btn {
+    background: #ff9800;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+

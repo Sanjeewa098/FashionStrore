@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Girls Clothing Collection</title>
+    <link rel="stylesheet" href="girls.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <h1>Girls Clothing Collection</h1>
+    <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button>Search</button>
+    </div>
+</header>
+
+<section class="products">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/3419652/pexels-photo-3419652.jpeg" alt="">
+        <h3>Party Dresses</h3>
+        <p class="price">LKR 1350.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Party Dresses', 1350)">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/10987915/pexels-photo-10987915.jpeg" alt="">
+        <h3>Winter Dresses</h3>
+        <p class="price">LKR2200.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Winter Dresses', 2200)">Add to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/2112636/pexels-photo-2112636.jpeg" alt="">
+        <h3>T-Shirts</h3>
+        <p class="price">LKR1850.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('T-Shirts', 1850)">Add to Cart</button>
+    </div>
+
+     <div class="product-card">
+        <img src="https://images.pexels.com/photos/7716929/pexels-photo-7716929.jpeg" alt="">
+        <h3>Blouses</h3>
+        <p class="price">LKR 750.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Blouses', 750)">Add to Cart</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/9167316/pexels-photo-9167316.jpeg" alt="">
+        <h3>Casual Dresses</h3>
+        <p class="price">LKR2600.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Casual Dresses', 2600)">Add to Cart</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/13318901/pexels-photo-13318901.jpeg" alt="">
+        <h3>Sweatshirts & Hoodies</h3>
+        <p class="price">LKR2250.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Sweatshirts & Hoodies', 2250)">Add to Cart</button>
+    </div>
+     <!-- Product 7 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/6652509/pexels-photo-6652509.jpeg" alt="">
+        <h3>Bottoms</h3>
+        <p class="price">LKR1050.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Bottoms', 1050)">Add to Cart</button>
+    </div>
+
+     <div class="product-card">
+        <img src="https://images.pexels.com/photos/30341825/pexels-photo-30341825.jpeg" alt="">
+        <h3>Outerwear</h3>
+        <p class="price">LKR 850.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Outerwear', 850)">Add to Cart</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/30366406/pexels-photo-30366406.jpeg" alt="">
+        <h3>Activewear</h3>
+        <p class="price">LKR2000.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Activewear', 2000)">Add to Cart</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="product-card">
+        <img src="https://images.pexels.com/photos/20167957/pexels-photo-20167957.jpeg" alt="">
+        <h3>Swimwear</h3>
+        <p class="price">LKR1250.00</p>
+
+        <label>Size:</label>
+        <select>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+        </select>
+
+        <button onclick="addToCart('Casual Skirt', 1250)">Add to Cart</button>
+    </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Contact</h3>
+      <p>37, Kandy Rd, Colombo</p>
+      <p>📞 077 241 5235</p>
+      <p>✉️ online@fashionbug.lk</p>
+    </div>
+
+    <!-- Shop By -->
+    <div class="footer-column">
+      <h3>Shop By</h3>
+      <ul>
+        <li><a href="girls.html">Women</a></li>
+        <li><a href="boys.html">Men</a></li>
+        <li><a href="kids.html">Kids</a></li>
+        <li><a href="checkout.html">Sale</a></li>
+      </ul>
+    </div>
+
+    <!-- Information -->
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="carrers.html">Careers</a></li>
+        <li><a href="return.html">Return Policy</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="checkout.js"></script>
+</body>
+</html>

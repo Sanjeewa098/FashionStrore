@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout</title>
+<link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+<div class="checkout-container">
+
+<!-- LEFT SIDE -->
+<div class="checkout-left">
+
+<h2>Contact</h2>
+<input type="text" placeholder="Email or mobile number">
+
+<h2>Delivery</h2>
+<select>
+  <option>Sri Lanka</option>
+</select>
+
+<div class="row">
+  <input type="text" placeholder="First name">
+  <input type="text" placeholder="Last name">
+</div>
+
+<input type="text" placeholder="Company (optional)">
+<input type="text" placeholder="Address">
+
+<div class="row">
+  <input type="text" placeholder="City">
+  <input type="text" placeholder="Postal code">
+</div>
+
+<h2>Shipping Method</h2>
+<label class="radio-box">
+  <input type="radio" name="ship" checked>
+  Colombo District – Rs. 250
+</label>
+
+<label class="radio-box">
+  <input type="radio" name="ship">
+  Other Districts – Rs. 350
+</label>
+
+<h2>Payment</h2>
+<label class="radio-box">
+  <input type="radio" name="pay" checked>
+  Credit / Debit Card
+</label>
+
+<label class="radio-box">
+  <input type="radio" name="pay">
+  Cash on Delivery (COD)
+</label>
+
+<button class="pay-btn" onclick="placeOrder()">Pay Now</button>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="checkout-right">
+
+<h3>Order Summary</h3>
+<div id="cartItems"></div>
+
+<hr>
+
+<p>Subtotal: <span id="subtotal">Rs. 0</span></p>
+<p>Shipping: <span id="shipping">Rs. 250</span></p>
+<h3>Total: <span id="total">Rs. 0</span></h3>
+
+</div>
+
+</div>
+
+<script src="checkout.js"></script>
+</body>
+</html>
